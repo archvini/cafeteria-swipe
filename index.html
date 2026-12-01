@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Cafeteria Swipe</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <h1>☕ Cafeteria Swipe</h1>
+    <button id="btn-favs" class="chip" type="button">Favoritas <span id="fav-count">0</span></button>
+  </header>
+
+  <main>
+    <p id="status" class="status" role="status">Procurando sua localização…</p>
+
+    <section id="deck" class="deck" aria-label="Cafeterias próximas"></section>
+
+    <div id="actions" class="actions" hidden>
+      <button id="btn-skip" class="round skip" type="button" aria-label="Pular">✕</button>
+      <button id="btn-like" class="round like" type="button" aria-label="Favoritar">♥</button>
+    </div>
+    <p class="hint" id="hint" hidden>Deslize para a direita para favoritar, para a esquerda para pular.</p>
+  </main>
+
+  <aside id="favs-panel" class="panel" hidden>
+    <div class="panel-head">
+      <h2>Suas favoritas</h2>
+      <button id="btn-close" class="chip" type="button">Fechar</button>
+    </div>
+    <ul id="favs-list" class="favs-list"></ul>
+  </aside>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/hammer.js/2.0.8/hammer.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
